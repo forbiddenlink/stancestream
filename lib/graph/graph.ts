@@ -94,7 +94,7 @@ export async function runDebate(
     tags: ["debate", "stancestream"],
   });
 
-  console.log(`[Debate] Starting debate: ${config.debateId}`);
+  console.log("[Debate] Starting debate: %s", config.debateId);
   console.log(`[Debate] Topic: ${config.topic}`);
   console.log(`[Debate] Rounds: ${config.rounds}`);
 
@@ -114,7 +114,7 @@ export async function runDebate(
     for await (const chunk of stream) {
       // Check for cancellation
       if (process?.cancelled) {
-        console.log(`[Debate] Cancelled: ${config.debateId}`);
+        console.log("[Debate] Cancelled: %s", config.debateId);
         break;
       }
 
@@ -171,7 +171,7 @@ export async function runDebate(
       callbacks.onComplete(finalState);
     }
 
-    console.log(`[Debate] Completed: ${config.debateId}`);
+    console.log("[Debate] Completed: %s", config.debateId);
     console.log(
       `[Debate] Final scores: PRO ${finalState.scores.pro} - CON ${finalState.scores.con}`,
     );
@@ -187,7 +187,7 @@ export async function runDebate(
 
     return finalState;
   } catch (error) {
-    console.error(`[Debate] Error in ${config.debateId}:`, error);
+    console.error("[Debate] Error in %s:", config.debateId, error);
     if (callbacks.onError && error instanceof Error) {
       callbacks.onError(error);
     }
@@ -231,7 +231,7 @@ export function createDebateOrchestrator() {
       const process = activeDebates.get(debateId);
       if (process) {
         process.cancelled = true;
-        console.log(`[Orchestrator] Cancelled debate: ${debateId}`);
+        console.log("[Orchestrator] Cancelled debate: %s", debateId);
         return true;
       }
       return false;

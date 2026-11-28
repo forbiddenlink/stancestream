@@ -144,7 +144,7 @@ router.post("/start", async (req: Request, res: Response) => {
     return;
   }
 
-  console.log(`[LangGraph] Starting debate: ${debateId}`);
+  console.log("[LangGraph] Starting debate: %s", debateId);
   console.log(`[LangGraph] Topic: ${topic}`);
   console.log(`[LangGraph] Rounds: ${rounds}`);
 
@@ -212,7 +212,7 @@ router.post("/start", async (req: Request, res: Response) => {
       },
     })
     .catch((error) => {
-      console.error(`[LangGraph] Debate error: ${debateId}`, error);
+      console.error("[LangGraph] Debate error: %s", debateId, error);
       broadcastToDebate(debateId, "error", {
         type: "error",
         message: error.message,
@@ -314,7 +314,7 @@ router.post("/run", async (req: Request, res: Response) => {
     return;
   }
 
-  console.log(`[LangGraph] Running complete debate: ${debateId}`);
+  console.log("[LangGraph] Running complete debate: %s", debateId);
 
   try {
     const config: DebateConfig = {
@@ -347,7 +347,7 @@ router.post("/run", async (req: Request, res: Response) => {
       timestamp: new Date().toISOString(),
     });
   } catch (error) {
-    console.error(`[LangGraph] Debate error: ${debateId}`, error);
+    console.error("[LangGraph] Debate error: %s", debateId, error);
     res.status(500).json({
       success: false,
       error: error instanceof Error ? error.message : "Unknown error",
