@@ -66,11 +66,14 @@ export function validateEnvironment() {
         
         console.log('✅ Environment validation successful');
         console.log(`📊 Configuration:`);
-        console.log(`   - Environment: ${validated.NODE_ENV}`);
-        console.log(`   - Port: ${validated.PORT}`);
-        console.log(`   - Log Level: ${validated.LOG_LEVEL}`);
-        console.log(`   - Rate Limit: ${validated.API_RATE_LIMIT} req/min`);
-        console.log(`   - Redis Pool Size: ${validated.REDIS_POOL_SIZE || 3}`);
+        // Only non-secret settings are echoed. Values are rebuilt from fixed
+        // allowlists or numbers so the object holding API keys is never logged.
+        const pick = (value, allowed) => allowed.find((a) => a === value) ?? 'unknown';
+        console.log('   - Environment: %s', pick(validated.NODE_ENV, ['development', 'production', 'test']));
+        console.log('   - Port: %d', Number(validated.PORT));
+        console.log('   - Log Level: %s', pick(validated.LOG_LEVEL, ['error', 'warn', 'info', 'debug', 'trace']));
+        console.log('   - Rate Limit: %d req/min', Number(validated.API_RATE_LIMIT));
+        console.log('   - Redis Pool Size: %d', Number(validated.REDIS_POOL_SIZE || 3));
         
         return validated;
     } catch (error) {
