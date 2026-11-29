@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.5](https://github.com/forbiddenlink/stancestream/compare/v1.3.4...v1.3.5) (2026-11-28)
+
+
+### Bug Fixes
+
+* **security:** resolve CodeQL alerts (prompt injection, format string, logging) ([#198](https://github.com/forbiddenlink/stancestream/issues/198)) ([d84775f](https://github.com/forbiddenlink/stancestream/commit/d84775f70ecbd07c424549179614baaf30f7fad9))
+
 ## [1.3.4](https://github.com/forbiddenlink/stancestream/compare/v1.3.3...v1.3.4) (2026-11-27)
 
 
