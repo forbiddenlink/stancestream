@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/forbiddenlink/stancestream/compare/v1.3.5...v1.4.0) (2026-12-01)
+
+
+### Features
+
+* **home:** scoreboard and scrubbable stance rope in Oswald ([#202](https://github.com/forbiddenlink/stancestream/issues/202)) ([f9bea8a](https://github.com/forbiddenlink/stancestream/commit/f9bea8a3ee51ac525287db5b8c87a5b1ed202f3d))
+
 ## [1.3.5](https://github.com/forbiddenlink/stancestream/compare/v1.3.4...v1.3.5) (2026-11-28)
 
 
