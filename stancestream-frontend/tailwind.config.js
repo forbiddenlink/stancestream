@@ -10,7 +10,7 @@ module.exports = {
             fontFamily: {
                 'sans': ['Hanken Grotesk', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
                 'mono': ['Hanken Grotesk', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
-                'display': ['Source Serif 4', 'Iowan Old Style', 'Georgia', 'serif'],
+                'display': ['Oswald', 'Arial Narrow', 'Helvetica Neue', 'Arial', 'sans-serif'],
                 'serif': ['Source Serif 4', 'Iowan Old Style', 'Georgia', 'serif']
             },
 
