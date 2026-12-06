@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.1](https://github.com/forbiddenlink/stancestream/compare/v1.4.0...v1.4.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** raise cross-spawn floor for ghsa-ghv9-86vm-4v8m ([#204](https://github.com/forbiddenlink/stancestream/issues/204)) ([d1d5031](https://github.com/forbiddenlink/stancestream/commit/d1d503144eff4d0a4ec4bd515254ef60e9931ccf))
+
 ## [1.4.0](https://github.com/forbiddenlink/stancestream/compare/v1.3.5...v1.4.0) (2026-12-01)
 
 
