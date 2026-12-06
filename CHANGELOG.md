@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.2](https://github.com/forbiddenlink/stancestream/compare/v1.4.1...v1.4.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** raise cross-spawn floor to 7.1.1 for GHSA-w3gc-668g-rf8f ([#206](https://github.com/forbiddenlink/stancestream/issues/206)) ([dfef8fa](https://github.com/forbiddenlink/stancestream/commit/dfef8fa34ee63cf6b1d94c55e0bac35952e8a67e))
+
 ## [1.4.1](https://github.com/forbiddenlink/stancestream/compare/v1.4.0...v1.4.1) (2026-12-06)
 
 
