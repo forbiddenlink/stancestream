@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.3](https://github.com/forbiddenlink/stancestream/compare/v1.4.2...v1.4.3) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** override cross-spawn to 7.1.x for GHSA-ghv9-86vm-4v8m ([#208](https://github.com/forbiddenlink/stancestream/issues/208)) ([a6e3386](https://github.com/forbiddenlink/stancestream/commit/a6e3386a5020907800639d99ba40375d2c52945f))
+
 ## [1.4.2](https://github.com/forbiddenlink/stancestream/compare/v1.4.1...v1.4.2) (2026-12-06)
 
 
