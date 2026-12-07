@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.4](https://github.com/forbiddenlink/stancestream/compare/v1.4.3...v1.4.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** raise engine.io, mongoose and ws override floor to the patched release ([#213](https://github.com/forbiddenlink/stancestream/issues/213)) ([ba08a28](https://github.com/forbiddenlink/stancestream/commit/ba08a2859f6a27d446bea8d01bc2749b9587be7c))
+* **release:** request workflows permission on the release app token ([#211](https://github.com/forbiddenlink/stancestream/issues/211)) ([6833fef](https://github.com/forbiddenlink/stancestream/commit/6833fef2adb21ff10ef09e21cbdc122473b19fdd))
+
 ## [1.4.3](https://github.com/forbiddenlink/stancestream/compare/v1.4.2...v1.4.3) (2026-12-06)
 
 
