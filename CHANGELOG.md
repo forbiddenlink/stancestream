@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.5](https://github.com/forbiddenlink/stancestream/compare/v1.4.4...v1.4.5) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** raise minimatch override floor to 11.0.10 ([#214](https://github.com/forbiddenlink/stancestream/issues/214)) ([32f2840](https://github.com/forbiddenlink/stancestream/commit/32f28409e3caa4a1b46b3542cb95624d707d33d8))
+
 ## [1.4.4](https://github.com/forbiddenlink/stancestream/compare/v1.4.3...v1.4.4) (2026-12-07)
 
 
