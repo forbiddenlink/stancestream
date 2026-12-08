@@ -157,10 +157,11 @@
       "@grpc/grpc-js": ">=1.14.5 <2",
       "moment": ">=2.31.0 <3",
       "follow-redirects": ">=1.16.2 <2.0.0",
-      "minimatch@7": ">=11.0.5 <12",
-      "minimatch@8": ">=11.0.5 <12",
-      "minimatch@9": ">=11.0.5 <12",
-      "minimatch@10": ">=11.0.5 <12"
+      "minimatch@7": ">=11.0.10 <12",
+      "minimatch@8": ">=11.0.10 <12",
+      "minimatch@9": ">=11.0.10 <12",
+      "minimatch@10": ">=11.0.10 <12",
+      "minimatch@11": ">=11.0.10 <12"
     }
   },
   "engines": {
