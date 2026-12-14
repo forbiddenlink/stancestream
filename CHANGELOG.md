@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.6](https://github.com/forbiddenlink/stancestream/compare/v1.4.5...v1.4.6) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** raise glob override floor to 14.0.6 to clear Dependabot alerts ([#216](https://github.com/forbiddenlink/stancestream/issues/216)) ([7bf15f3](https://github.com/forbiddenlink/stancestream/commit/7bf15f3e8c3e98f186e91a08adbcd18239b7af9b))
+
 ## [1.4.5](https://github.com/forbiddenlink/stancestream/compare/v1.4.4...v1.4.5) (2026-12-08)
 
 
