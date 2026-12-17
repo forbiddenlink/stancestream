@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.7](https://github.com/forbiddenlink/stancestream/compare/v1.4.6...v1.4.7) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** patch vite and semver advisories ([#218](https://github.com/forbiddenlink/stancestream/issues/218)) ([dc8be7c](https://github.com/forbiddenlink/stancestream/commit/dc8be7c65dac8234448fbf5c85017893807e3773))
+* remove unused socket.ts that breaks typecheck ([#219](https://github.com/forbiddenlink/stancestream/issues/219)) ([d772c5f](https://github.com/forbiddenlink/stancestream/commit/d772c5fb4f9cd9bbed44e07b803ba9557609d33e))
+
 ## [1.4.6](https://github.com/forbiddenlink/stancestream/compare/v1.4.5...v1.4.6) (2026-12-14)
 
 
